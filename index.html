@@ -76,10 +76,10 @@
   .me{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--radius)}
   @media (max-width:760px){.about{grid-template-columns:1fr}.me{max-width:300px}}
   .ws{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin-top:20px}
-  .ws img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px}
-  @media (max-width:520px){.ws img{aspect-ratio:4/3}}
+  .ws img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;border-radius:10px}
+  @media (max-width:520px){.ws img{aspect-ratio:auto}}
   .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px;margin-top:24px}
-  .gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
+  .gallery img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 25%;border-radius:10px}
   .gallery img.wide{grid-column:span 2;aspect-ratio:auto;height:100%}
   @media (max-width:520px){.gallery img.wide{grid-column:auto;aspect-ratio:1}}
   .todo{border:2px dashed var(--accent)}
