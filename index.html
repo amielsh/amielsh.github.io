@@ -74,6 +74,9 @@
   .about{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:40px;align-items:center}
   .me{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--radius)}
   @media (max-width:760px){.about{grid-template-columns:1fr}.me{max-width:300px}}
+  .ws{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+  .ws img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px}
+  @media (max-width:520px){.ws{grid-template-columns:1fr}.ws img{aspect-ratio:4/3}}
   .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px;margin-top:24px}
   .gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
   .gallery img.wide{grid-column:span 2;aspect-ratio:auto;height:100%}
@@ -156,6 +159,11 @@
         <div class="card"><h3><span lang="he">הרצאות וסדנאות</span><span lang="en">Lectures and workshops</span></h3><p><span lang="he">הרצאות על עולם הפטריות, גידול, מחקר ומדע, לקהל הרחב, לארגונים ולמוסדות לימוד.</span><span lang="en">Talks on the world of fungi, cultivation, research and science, for the public, organizations and schools.</span></p></div>
         <div class="card"><h3><span lang="he">פטריות אקזוטיות</span><span lang="en">Exotic mushrooms</span></h3><p><span lang="he">גידול פטריות מאכל אקזוטיות כמו פטריות יער ורעמת האריה.</span><span lang="en">Growing exotic gourmet mushrooms such as oyster mushrooms and lion's mane.</span></p></div>
         <div class="card"><h3><span lang="he">ייעוץ בגידול פטריות</span><span lang="en">Mushroom cultivation consulting</span></h3><p><span lang="he">ליווי מקצועי בגידול פטריות, מהמעבדה ועד הביוריאקטור.</span><span lang="en">Professional guidance on growing fungi, from the lab to the bioreactor.</span></p></div>
+      </div>
+      <div class="ws">
+        <img src="images/ws1.jpg" alt="Amiel opening a mushroom cultivation workshop" loading="lazy">
+        <img src="images/ws2.jpg" alt="Explaining grain spawn preparation at a workshop" loading="lazy">
+        <img src="images/ws3.jpg" alt="Amiel teaching mushroom cultivation" loading="lazy">
       </div>
     </div>
   </section>
